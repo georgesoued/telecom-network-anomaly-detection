@@ -1,0 +1,10 @@
+{
+  "seuils": {
+    "seuils": 0.5,
+    "zscore": 6.143684050357424,
+    "if_brut": 0.6797194641887054,
+    "if_ecarts": 0.5095169705137566
+  },
+  "persistance_h": 2,
+  "methode_retenue": "zscore"
+}

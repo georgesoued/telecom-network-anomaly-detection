@@ -1,0 +1,115 @@
+{
+  "methodes": {
+    "seuils": {
+      "precision": 0.9375,
+      "rappel": 0.6222222222222222,
+      "f1": 0.7479964381121995,
+      "nb_alertes": 32,
+      "fausses_alertes_par_jour": 0.06666666666666667,
+      "incidents": 45,
+      "incidents_detectes": 28,
+      "delai_median_h": 1.0,
+      "rappel_par_type": {
+        "cellule dormante": 0.0,
+        "dégradation": 0.333,
+        "panne": 1.0,
+        "saturation": 1.0
+      },
+      "delai_par_type": {
+        "cellule dormante": null,
+        "dégradation": 60.0,
+        "panne": 1.0,
+        "saturation": 1.0
+      }
+    },
+    "zscore": {
+      "precision": 0.9464285714285714,
+      "rappel": 1.0,
+      "f1": 0.9724770642201834,
+      "nb_alertes": 56,
+      "fausses_alertes_par_jour": 0.1,
+      "incidents": 45,
+      "incidents_detectes": 45,
+      "delai_median_h": 1.0,
+      "rappel_par_type": {
+        "cellule dormante": 1.0,
+        "dégradation": 1.0,
+        "panne": 1.0,
+        "saturation": 1.0
+      },
+      "delai_par_type": {
+        "cellule dormante": 1.0,
+        "dégradation": 26.0,
+        "panne": 1.0,
+        "saturation": 1.0
+      }
+    },
+    "if_brut": {
+      "precision": 0.9583333333333334,
+      "rappel": 0.5111111111111111,
+      "f1": 0.6666666666666666,
+      "nb_alertes": 24,
+      "fausses_alertes_par_jour": 0.03333333333333333,
+      "incidents": 45,
+      "incidents_detectes": 23,
+      "delai_median_h": 1.0,
+      "rappel_par_type": {
+        "cellule dormante": 0.0,
+        "dégradation": 0.0,
+        "panne": 1.0,
+        "saturation": 1.0
+      },
+      "delai_par_type": {
+        "cellule dormante": null,
+        "dégradation": null,
+        "panne": 1.0,
+        "saturation": 1.0
+      }
+    },
+    "if_ecarts": {
+      "precision": 0.9538461538461539,
+      "rappel": 1.0,
+      "f1": 0.9763779527559054,
+      "nb_alertes": 65,
+      "fausses_alertes_par_jour": 0.1,
+      "incidents": 45,
+      "incidents_detectes": 45,
+      "delai_median_h": 1.0,
+      "rappel_par_type": {
+        "cellule dormante": 1.0,
+        "dégradation": 1.0,
+        "panne": 1.0,
+        "saturation": 1.0
+      },
+      "delai_par_type": {
+        "cellule dormante": 1.0,
+        "dégradation": 29.0,
+        "panne": 1.0,
+        "saturation": 1.0
+      }
+    }
+  },
+  "persistance_zscore": {
+    "1": {
+      "precision": 0.6153846153846154,
+      "rappel": 0.9777777777777777,
+      "f1": 0.7553648068669527,
+      "fausses_alertes_par_jour": 1.3333333333333333,
+      "delai_median_h": 0.0
+    },
+    "2": {
+      "precision": 0.9464285714285714,
+      "rappel": 1.0,
+      "f1": 0.9724770642201834,
+      "fausses_alertes_par_jour": 0.1,
+      "delai_median_h": 1.0
+    },
+    "3": {
+      "precision": 0.8367346938775511,
+      "rappel": 0.8444444444444444,
+      "f1": 0.840571891016995,
+      "fausses_alertes_par_jour": 0.26666666666666666,
+      "delai_median_h": 2.0
+    }
+  }
+}

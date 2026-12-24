@@ -1,0 +1,14 @@
+# Données simulées (regénérées par python -m src.simulate)
+data/*
+!data/LISEZMOI.md
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Système
+.DS_Store
+Thumbs.db
